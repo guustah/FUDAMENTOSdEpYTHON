@@ -1,0 +1,11 @@
+Lista de compras para o cardápio:
+- Pão
+- Manteiga
+- Café
+- Arroz
+- Feijão
+- Frango
+- Salada (alface, tomate, cenoura)
+- Frutas (banana, maçã, laranja)
+- Suco (laranja, uva)
+- Legumes (batata, cenoura, abobrinha)

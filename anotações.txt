@@ -1,0 +1,10 @@
+Criação de cabeçalhos no programa 
+laços de repitição
+    for, menus
+    while
+    criação de menus
+
+tarde:
+listas
+funções**
+Limpar terminal/funções
